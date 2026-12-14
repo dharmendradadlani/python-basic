@@ -1,0 +1,103 @@
+# Exercise 1: Basic Tuple Operations
+# Exercise 2: The Trailing Comma
+# Exercise 3: Tuple Repetition
+# Exercise 4: Tuple Concatenation
+# Exercise 5: Tuple Slicing
+# Exercise 6: Tuple Reversal
+# Exercise 7: Counting
+# Exercise 8: Tuple Unpacking
+# Exercise 9: The Swap Trick
+# Exercise 10: Nested Tuple Access
+
+# Exercise 1: Basic Tuple Operations
+
+colour = ("red", "yellow", "green", "Dharmendra")
+
+# Print the tuple
+print(colour)
+
+# Access elements
+print(colour[0])
+print(colour[2])
+
+# Find the length
+print(len(colour))
+
+# Exercise 2: The Trailing Comma
+a = (10)
+b = (10,)
+
+print(type(a))
+print(type(b))
+
+# Exercise 3: Tuple Repetition
+
+colour = ("red", "yellow", "green", "Dharmendra")
+print(colour*3)
+
+# Exercise 4: Tuple Concatenation
+
+a=(1,2,3)
+b=(4,5,6)
+
+c=a+b
+print("Tuple Concatenation",c)
+
+# Exercise 5: Tuple Slicing
+
+a=(1,2,3,4,5,6)
+
+print(a[1:3])
+print(a[3])
+print(a[4])
+
+# Exercise 6: Tuple Reversal
+
+a=(1,2,3,4,5,6)
+
+print("Reverse Tuple :: ", a[::-1])
+
+# Exercise 7: Counting. or length of the tuple
+
+a=(1,2,3,4,5,6)
+
+print("Count of tuple ", len(a))
+
+
+# Exercise 8: Tuple Unpacking
+
+a=('Dharmendra',10,True,'Tuple')
+b,c,d,e=a
+
+print(b)
+print(c)
+print(d)
+print(e)
+
+# It will store a's value in b,c,d,e
+
+# Exercise 9: The Swap Trick
+
+T1=(20,30,40,50)
+T2=('red','yellow','green','orange')
+T1,T2=T2,T1
+
+print("T1 values  ",T1)
+print("T2 values  ",T2)
+
+
+# Exercise 10: Nested Tuple Access
+# Exercise 10: Nested Tuple Access
+
+
+T1=(20,30,40,50,('red','yellow'),(True,10,'black',12.5))
+                    #               0   1   2       3
+                    # 0   1         
+ #   0  1 2   3      4                5  
+
+
+print(T1[0])
+
+print(T1[4][0]) 
+
+print(T1[5][3]) 
